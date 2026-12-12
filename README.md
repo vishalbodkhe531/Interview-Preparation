@@ -1,1 +1,1 @@
-initial commit
+ coding practice covering JavaScript fundamentals, DSA, system design, and full-stack interview questions with clean solutions.
