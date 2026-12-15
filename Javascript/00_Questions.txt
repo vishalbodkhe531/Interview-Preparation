@@ -18,3 +18,31 @@ Output: true
 Input: [1, 2, 3, 5, 6]
 Output: 4
 -------------------------------------------------------------------------------------------
+6. Flatten a nested array
+Input: [1, [2, 3], [4, [5, 6]]]
+Output: [1, 2, 3, 4, 5, 6]
+-------------------------------------------------------------------------------------------
+7. Find the longest word in a sentence
+Input: "I am a JavaScript developer"
+Output: "JavaScript"
+-------------------------------------------------------------------------------------------
+8. Find the first non-repeating character
+Input: "aabbcddee"
+Output: "c"
+-------------------------------------------------------------------------------------------
+9. Find all pairs whose sum equals the target
+Input: [2, 4, 3, 5, 7, 8, 1]
+Target: 9
+Output: [[2, 7], [4, 5], [8, 1]]
+-------------------------------------------------------------------------------------------
+10. Group an array of objects by a property
+Input: [
+  { name: "Amit", role: "Developer" },
+  { name: "Rahul", role: "Designer" },
+  { name: "Vishal", role: "Developer"}
+]
+Output: {
+  Developer: ["Amit", "Vishal"],
+  Designer: ["Rahul"]
+}
+-------------------------------------------------------------------------------------------
