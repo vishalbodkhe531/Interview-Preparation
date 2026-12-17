@@ -26,3 +26,7 @@ for (let i of arr) {
 }
 
 console.log(obj);
+
+
+
+

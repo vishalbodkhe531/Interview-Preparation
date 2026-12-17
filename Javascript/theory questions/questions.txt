@@ -1,0 +1,30 @@
+1. Hoisting and Temporal Dead Zone (TDZ)
+What is hoisting in JavaScript? How does hoisting work differently with var, let, const, and functions?
+-------------------------------------------------------------------------------------------
+2. Closures
+What is a closure in JavaScript? Explain it with an example and a real-world use case.
+-------------------------------------------------------------------------------------------
+3. Event Loop
+How does the JavaScript event loop work? Explain the relationship between the call stack, Web APIs, microtask queue and callback queue.
+-------------------------------------------------------------------------------------------
+4. Promises and Async/Await
+What is a Promise? What are its three states? What is the difference between .then().catch() and async/await?
+-------------------------------------------------------------------------------------------
+5. Shallow Copy vs Deep Copy
+What is the difference between shallow copy and deep copy? How does the spread operator behave with nested objects?
+-------------------------------------------------------------------------------------------
+6. The this Keyword
+How does the this keyword work in JavaScript? What is the difference between this in a regular function and an arrow function?
+-------------------------------------------------------------------------------------------
+7. Call, Apply and Bind
+What is the difference between call(), apply(), and bind()? When should we use them?
+-------------------------------------------------------------------------------------------
+8. Event Bubbling, Capturing and Delegation
+What is event bubbling and event capturing? How does event delegation work, and why is it useful?
+-------------------------------------------------------------------------------------------
+9. Debouncing vs Throttling
+What is the difference between debouncing and throttling? Explain both with real-world examples.
+-------------------------------------------------------------------------------------------
+10. Prototype and Prototypal Inheritance
+What is a prototype in JavaScript? How does prototypal inheritance work?
+-------------------------------------------------------------------------------------------
